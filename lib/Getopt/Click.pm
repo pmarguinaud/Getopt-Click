@@ -784,6 +784,12 @@ Lists and hashes which are empty are skipped too, unless they are compact; in th
 The source code of the clickable package has to be readable, and the routine has to follow the call to
 C<click>; this does not work for code created with C<eval>.
 
+=head1 SOURCE CODE
+
+The source code is available at L<https://github.com/pmarguinaud/Getopt-Click>.
+
+Please report bugs at L<https://github.com/pmarguinaud/Getopt-Click/issues>.
+
 =head1 SEE ALSO
 
 L<Getopt::Long>, L<Getopt::Long::Descriptive>, L<App::Cmd>

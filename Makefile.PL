@@ -20,4 +20,22 @@ use ExtUtils::MakeMaker 6.64;
     'File::Basename' => 0,
     'Getopt::Long'   => 0,
   },
+  META_MERGE         =>
+  {
+    'meta-spec' => { version => 2 },
+    resources   =>
+    {
+      homepage   => 'https://github.com/pmarguinaud/Getopt-Click',
+      repository =>
+      {
+        type => 'git',
+        url  => 'https://github.com/pmarguinaud/Getopt-Click.git',
+        web  => 'https://github.com/pmarguinaud/Getopt-Click',
+      },
+      bugtracker =>
+      {
+        web => 'https://github.com/pmarguinaud/Getopt-Click/issues',
+      },
+    },
+  },
 );
