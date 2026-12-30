@@ -1,0 +1,11 @@
+Changes
+examples/clickable.pm
+examples/clickme.pl
+lib/Getopt/Click.pm
+Makefile.PL
+MANIFEST
+README
+t/click.t
+t/hook.t
+t/lib/Demo.pm
+t/lib/DemoHook.pm
